@@ -1,0 +1,1 @@
+_This wiki is generated from [docs/](https://github.com/regetskcob/KNX-Monitor-Code/tree/main/docs) in the code repository. Changes go there as a pull request, see [CONTRIBUTING.md](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/CONTRIBUTING.md)._
