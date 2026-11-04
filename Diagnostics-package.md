@@ -1,5 +1,3 @@
-# Diagnostics package
-
 A support feature: a user sends a problem together with a bus recording and
 the project; the recipient opens the package in the app and replays it.
 

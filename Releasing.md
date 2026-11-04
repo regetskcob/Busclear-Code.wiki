@@ -1,5 +1,3 @@
-# Releasing
-
 Everything goes through one entry point, `tool/release.sh`. `tool/release.sh
 verify` runs the same checks as the CI and is the step before every push.
 

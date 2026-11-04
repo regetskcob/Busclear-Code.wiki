@@ -1,5 +1,3 @@
-# Resilience tests on real hardware
-
 What can be checked without hardware runs automatically:
 
 | What | Where | Runs |

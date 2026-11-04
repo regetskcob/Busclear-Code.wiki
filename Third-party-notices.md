@@ -1,5 +1,3 @@
-# Third-party notices
-
 KNX Monitor is licensed under the GNU General Public License v3.0 (see
 [LICENSE](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/LICENSE)). Dependencies from pub.dev keep their own licences; the
 apps list them under "Licences". This file covers code and data that live in

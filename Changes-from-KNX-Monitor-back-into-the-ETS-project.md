@@ -1,5 +1,3 @@
-# Changes from KNX Monitor back into the ETS project
-
 What does it take for datapoint types, flags and links changed or found in
 KNX Monitor to end up in the real ETS project? None of this has been tried in
 ETS yet; the ETS test procedure is at the end.

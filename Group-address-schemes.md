@@ -1,5 +1,3 @@
-# Group address schemes
-
 KNX prescribes neither a structure nor a naming convention for group
 addresses. The app therefore only uses what names, the ETS path and the
 datapoint type reveal. Test projects for the schemes below are in

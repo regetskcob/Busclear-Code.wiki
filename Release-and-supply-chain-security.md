@@ -1,5 +1,3 @@
-# Release and supply chain security
-
 The Home Assistant add-on runs with host networking and access to the Home
 Assistant API. Whoever can push an image to `ghcr.io/regetskcob/*-knx-monitor`
 controls the KNX bus of every installation that updates. The path from source

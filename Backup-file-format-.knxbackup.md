@@ -1,5 +1,3 @@
-# Backup file format (`.knxbackup`)
-
 A full backup holds everything the KNX Monitor app keeps on one device, encrypted
 with a password the user chooses. The format is documented so that the data stays
 readable without the app. It applies to backups created by the native apps

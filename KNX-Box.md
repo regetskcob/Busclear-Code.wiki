@@ -1,5 +1,3 @@
-# KNX Box
-
 The KNX Box is a Raspberry Pi image that records a KNX installation on site,
 around the clock, without Home Assistant and without internet access. It reaches
 the bus through a KNXnet/IP interface or router on its Ethernet port, or directly

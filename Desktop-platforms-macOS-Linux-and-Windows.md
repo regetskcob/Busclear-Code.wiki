@@ -1,5 +1,3 @@
-# Desktop platforms: macOS, Linux and Windows
-
 Goal: the app offers the same on all three desktop platforms, with the scope
 of the iPad and iPhone app wherever that makes sense on a desktop.
 

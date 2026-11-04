@@ -1,5 +1,3 @@
-# Performance under bus load
-
 Measured on 14 October 2026 on an iPad (120 Hz, budget 8.3 ms per frame) with a
 profile build. The benchmark feeds telegrams at fixed rates through a simulated
 tunnel and records build and raster times of every frame (`FrameTiming`):

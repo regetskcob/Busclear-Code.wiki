@@ -1,5 +1,3 @@
-# KNX TP on a Raspberry Pi with the Weinzierl kBerry
-
 This guide describes how KNX Monitor connects to a KNX twisted-pair (TP) bus through the
 Weinzierl **KNX BAOS Module 838 "kBerry"** plugged onto a Raspberry Pi, without a KNXnet/IP
 gateway. It covers the hardware, the Raspberry Pi configuration, the serial protocol (FT1.2

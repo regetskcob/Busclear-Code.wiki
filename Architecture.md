@@ -1,5 +1,3 @@
-# Architecture
-
 KNX Monitor is one Flutter code base and one small Dart server. The app runs on
 iOS, iPadOS, Android, macOS, Windows, Linux and in the browser; the server keeps
 a permanent bus connection for the Home Assistant add-on, Docker and the KNX

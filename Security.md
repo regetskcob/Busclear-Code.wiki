@@ -1,5 +1,3 @@
-# Security
-
 How KNX Monitor protects the user's data and the KNX installation, written for
 people who audit the code. Every statement points at the code that implements
 it; where the protection ends, the section says so.
