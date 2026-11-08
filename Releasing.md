@@ -21,10 +21,10 @@ exist.
 How the images are signed and how to verify them:
 [release-security.md](Release-and-supply-chain-security).
 
-## KNX Box and Linux app
+## Busclear Box and Linux app
 
 Box images are built by `.github/workflows/box-image.yml` from a
-`box-v<version>` tag, see [knx-box.md](KNX-Box). The Linux app is built by
+`box-v<version>` tag, see [knx-box.md](Busclear-Box). The Linux app is built by
 the `linux` job of `.github/workflows/ci.yml` on an `app-v<version>` tag and
 attached to the release in the add-on repository.
 

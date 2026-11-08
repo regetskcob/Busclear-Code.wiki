@@ -1,6 +1,6 @@
-# KNX Monitor
+# Busclear
 
-Technical documentation of KNX Monitor. Users of the Home Assistant add-on find
+Technical documentation of Busclear. Users of the Home Assistant add-on find
 their guide in [ha-addon/knx_monitor/DOCS.md](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/ha-addon/knx_monitor/DOCS.md).
 The same documents are published as the
 [wiki](https://github.com/regetskcob/KNX-Monitor-Code/wiki), generated from
@@ -15,7 +15,7 @@ this folder on every release; changes go here.
 
 - [addon-recording.md](Add-on-shared-bus-connection-and-continuous-recording): the add-on server, its permanent
   bus connection, recording and the WebSocket protocol to the views.
-- [knx-box.md](KNX-Box): the Raspberry Pi image: first boot, storage and
+- [knx-box.md](Busclear-Box): the Raspberry Pi image: first boot, storage and
   compression, time without RTC, networking, services.
 - [kberry.md](KNX-TP-on-a-Raspberry-Pi-with-the-Weinzierl-kBerry): KNX TP through the Weinzierl kBerry: Pi setup,
   FT1.2, cEMI, sending and receiving. Written to be reused in other projects.
@@ -38,7 +38,7 @@ this folder on every release; changes go here.
 ## KNX and ETS
 
 - [group-addresses.md](Group-address-schemes): naming schemes the app recognises.
-- [ets-round-trip.md](Changes-from-KNX-Monitor-back-into-the-ETS-project): taking changes from KNX Monitor
+- [ets-round-trip.md](Changes-from-Busclear-back-into-the-ETS-project): taking changes from Busclear
   back into the ETS project.
 
 ## Project

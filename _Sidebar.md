@@ -8,7 +8,7 @@
 **Runtime**
 
 - [Add-on: shared bus connection and continuous recording](Add-on-shared-bus-connection-and-continuous-recording)
-- [KNX Box](KNX-Box)
+- [Busclear Box](Busclear-Box)
 - [KNX TP on a Raspberry Pi with the Weinzierl kBerry](KNX-TP-on-a-Raspberry-Pi-with-the-Weinzierl-kBerry)
 - [Desktop platforms: macOS, Linux and Windows](Desktop-platforms-macOS-Linux-and-Windows)
 - [Performance under bus load](Performance-under-bus-load)
@@ -23,7 +23,7 @@
 **KNX and ETS**
 
 - [Group address schemes](Group-address-schemes)
-- [Changes from KNX Monitor back into the ETS project](Changes-from-KNX-Monitor-back-into-the-ETS-project)
+- [Changes from Busclear back into the ETS project](Changes-from-Busclear-back-into-the-ETS-project)
 
 **Project**
 
