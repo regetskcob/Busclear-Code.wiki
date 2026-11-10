@@ -17,12 +17,15 @@
 **Data and security**
 
 - [Security](Security)
+- [Keys](Keys)
 - [Backup file format (.knxbackup)](Backup-file-format-.knxbackup)
 - [Diagnostics package](Diagnostics-package)
 
 **KNX and ETS**
 
 - [Group address schemes](Group-address-schemes)
+- [MCP server for AI tools](MCP-server-for-AI-tools)
+- [Working with the XKNX Editor](Working-with-the-XKNX-Editor)
 - [Changes from Busclear back into the ETS project](Changes-from-Busclear-back-into-the-ETS-project)
 
 **Project**
