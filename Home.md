@@ -15,12 +15,20 @@ this folder on every release; changes go here.
 
 - [addon-recording.md](Add-on-shared-bus-connection-and-continuous-recording): the add-on server, its permanent
   bus connection, recording and the WebSocket protocol to the views.
+- [event-channel.md](Event-channel): the event channel `/ws/events` for
+  automations without Supervisor (Home Assistant Container, ioBroker): format,
+  access, sequence numbers, slow clients.
+- [health-check.md](Health-check-on-the-server): the health check the server runs for
+  Home Assistant without the app: switching it on, the rules, the routes below
+  `/api/ha/health`, the result format.
 - [knx-box.md](Busclear-Box): the Raspberry Pi image: first boot, storage and
   compression, time without RTC, networking, services.
 - [kberry.md](KNX-TP-on-a-Raspberry-Pi-with-the-Weinzierl-kBerry): KNX TP through the Weinzierl kBerry: Pi setup,
   FT1.2, cEMI, sending and receiving. Written to be reused in other projects.
 - [desktop-platforms.md](Desktop-platforms-macOS-Linux-and-Windows): what differs on macOS, Linux
   and Windows.
+- [tap-points.md](Tap-points): several connections to one installation:
+  merging, the self-measuring window, gaps, Data Secure, sending, limits.
 - [performance.md](Performance-under-bus-load): behaviour under bus load.
 - [resilience-tests.md](Resilience-tests-on-real-hardware): tests on real hardware
   (add-on watchdog, rollback of the box setup, add-on upgrade).
@@ -33,13 +41,23 @@ this folder on every release; changes go here.
 - [keys.md](Keys): the keys that tell installations, boxes and app
   instances apart, who creates them and where they travel.
 - [backup-format.md](Backup-file-format-.knxbackup): the `.knxbackup` file format, with a
-  decryption example.
+  decryption example, and the box backup (whole box or container, restore,
+  encrypted KNX Secure keys).
 - [diagnostics-package.md](Diagnostics-package): what the diagnostics
   package contains and how it is anonymised.
+- [handover-format.md](Handover-package-fault-report-and-customer-files-.knxhandover-.knxreport-.knxcustomers): the file formats `.knxhandover`
+  (handover package), `.knxreport` (fault report) and `.knxcustomers`
+  (customer files for a second own device), with a decryption example,
+  limits and compatibility rules.
+- [floor-view.md](Bus-on-the-floor-plan): the bus on a floor plan: states, the open
+  file format `floor_view.json`, the server endpoints and the dashboard card.
 
 ## KNX and ETS
 
 - [group-addresses.md](Group-address-schemes): naming schemes the app recognises.
+- [dali.md](DALI-lighting-through-KNX): DALI lighting behind a KNX-DALI gateway: decoded datapoint
+  types, the model in `dali.json`, alarms, the emergency lighting log, gateway
+  profiles.
 - [mcp-server.md](MCP-server-for-AI-tools): the MCP server for AI tools: read-only
   access to history, findings and the project check.
 - [xknx-editor.md](Working-with-the-XKNX-Editor): working with the XKNX Editor: importing
