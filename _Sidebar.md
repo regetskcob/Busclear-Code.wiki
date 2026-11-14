@@ -29,6 +29,10 @@
 **KNX and ETS**
 
 - [Group address schemes](Group-address-schemes)
+- [Operating devices from their drawing, channel check](Operating-devices-from-their-drawing-channel-check)
+- [Locks: who locked what when](Locks-who-locked-what-when)
+- [Before/after: comparing the state of an installation](Beforeafter-comparing-the-state-of-an-installation)
+- [Heating check per room](Heating-check-per-room)
 - [DALI lighting through KNX](DALI-lighting-through-KNX)
 - [MCP server for AI tools](MCP-server-for-AI-tools)
 - [Working with the XKNX Editor](Working-with-the-XKNX-Editor)

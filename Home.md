@@ -55,6 +55,15 @@ this folder on every release; changes go here.
 ## KNX and ETS
 
 - [group-addresses.md](Group-address-schemes): naming schemes the app recognises.
+- [device-operation.md](Operating-devices-from-their-drawing-channel-check): operating actuators and push
+  buttons from their drawing, the channel check and the rooms page: what is
+  sent, how success is confirmed, what is never sent, why a display may be wrong.
+- [locks.md](Locks-who-locked-what-when): locks: which addresses count, how lock periods are
+  read from the recording, turning the reading around, limits.
+- [before-after.md](Beforeafter-comparing-the-state-of-an-installation): freezing the state of an installation
+  and comparing it later: changed values, silent devices.
+- [heating-check.md](Heating-check-per-room): the heating check per room: which
+  addresses count, the verdicts and their thresholds, limits.
 - [dali.md](DALI-lighting-through-KNX): DALI lighting behind a KNX-DALI gateway: decoded datapoint
   types, the model in `dali.json`, alarms, the emergency lighting log, gateway
   profiles.
