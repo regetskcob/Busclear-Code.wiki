@@ -115,7 +115,7 @@ and DALI address. The gateway of a report is its sender.
   | `addr`, `addrMask` | optional: `value & addrMask == addr`, `addrMask` defaults to `0x3F` |
 
   The server lists what it can do in its status (`features`: `bitsCheck`,
-  `dali`). The app hands a `bits` rule only to a server with `bitsCheck` and
+  `dali`, `sendersCheck`; see [watchers.md](Watchers)). The app hands a `bits` rule only to a server with `bitsCheck` and
   checks it itself otherwise. A watcher fires on every matching telegram; the
   change into and out of a fault is the alarm's job.
 

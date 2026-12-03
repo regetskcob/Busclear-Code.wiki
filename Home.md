@@ -18,6 +18,9 @@ this folder on every release; changes go here.
 - [event-channel.md](Event-channel): the event channel `/ws/events` for
   automations without Supervisor (Home Assistant Container, ioBroker): format,
   access, sequence numbers, slow clients.
+- [watchers.md](Watchers): watcher rules shared by app, add-on and box: the
+  kinds (group address, flags, new senders), the file `watch_rules.json` and
+  how older versions stay quiet.
 - [health-check.md](Health-check-on-the-server): the health check the server runs for
   Home Assistant without the app: switching it on, the rules, the routes below
   `/api/ha/health`, the result format.
@@ -55,6 +58,9 @@ this folder on every release; changes go here.
 ## KNX and ETS
 
 - [group-addresses.md](Group-address-schemes): naming schemes the app recognises.
+- [switch-cycles.md](Switching-cycles-per-relay-channel): switching cycles per relay channel:
+  which channels count, how changes are counted, the assumed relay life and
+  the wear hints.
 - [device-operation.md](Operating-devices-from-their-drawing-channel-check): operating actuators and push
   buttons from their drawing, the channel check and the rooms page: what is
   sent, how success is confirmed, what is never sent, why a display may be wrong.
