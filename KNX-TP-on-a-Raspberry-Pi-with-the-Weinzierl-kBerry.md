@@ -7,7 +7,7 @@ and a map of the code.
 The implementation is plain Dart with no native dependencies. It runs inside the Busclear
 server on the Raspberry Pi box image (`box/`). It is written so that the transport can be
 reused in other projects. The code is licensed under the **GNU GPL v3** (see
-[`LICENSE`](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/LICENSE)); reuse is welcome under that licence.
+[`LICENSE`](https://github.com/regetskcob/Busclear-Code/blob/main/LICENSE)); reuse is welcome under that licence.
 
 All paths below are relative to the repository root. Server code lives in
 `ha-addon/knx_monitor/server/` (abbreviated as `server/` below).
@@ -97,7 +97,7 @@ Reversed polarity at the bus terminal is the most frequently reported fault in c
 threads.
 
 Because the module has no mounting holes, it needs mechanical support in an enclosure subject to
-vibration. The 3D-printed case in [`box/case/README.md`](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/box/case/README.md) uses a printed
+vibration. The 3D-printed case in [`box/case/README.md`](https://github.com/regetskcob/Busclear-Code/blob/main/box/case/README.md) uses a printed
 bridge under the front end of the module, keeps about 11 mm between Pi and kBerry, and leaves
 the bus terminal reachable through the lid. The Pi 5 Active Cooler sits directly under the
 module; whether it fits has not been checked. An illustrated mounting guide is built from
@@ -144,7 +144,7 @@ None of this harms a Pi without a kBerry: the UART is simply unused.
 
 ### systemd sandbox
 
-The service unit [`box/files/knx-box.service`](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/box/files/knx-box.service) runs the server
+The service unit [`box/files/knx-box.service`](https://github.com/regetskcob/Busclear-Code/blob/main/box/files/knx-box.service) runs the server
 hardened. `PrivateDevices=yes` would hide the UART, so the unit grants access to the serial
 devices only: the Pi's UART and USB serial adapters.
 
@@ -640,14 +640,14 @@ The app shows this as a test page (`lib/ui/box_hat_screen.dart`).
 |---|---|
 | [`knx_io: lib/src/ft12.dart`](https://github.com/regetskcob/dart-knx/blob/main/packages/knx_io/lib/src/ft12.dart) | FT1.2 constants (`ft12Ack`, `ft12Reset`), `ft12Frame` encoder, `Ft12Decoder` and its events. Pure functions, no I/O. |
 | [`knx_io: lib/src/kberry.dart`](https://github.com/regetskcob/dart-knx/blob/main/packages/knx_io/lib/src/kberry.dart) | `SerialLine` interface, `TtyLine` (stty-based Linux tty), `Ft12Session` (ACK, FCB, retries, property services), `KberryProbe`, `classifyBusmon` |
-| [`server/lib/src/kberry.dart`](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/ha-addon/knx_monitor/server/lib/src/kberry.dart) | Box-specific: `kberrySystem`, `KberryService` (German report texts via `linkReport`) |
+| [`server/lib/src/kberry.dart`](https://github.com/regetskcob/Busclear-Code/blob/main/ha-addon/knx_monitor/server/lib/src/kberry.dart) | Box-specific: `kberrySystem`, `KberryService` (German report texts via `linkReport`) |
 | [`knx_io: lib/src/ft12_link.dart`](https://github.com/regetskcob/dart-knx/blob/main/packages/knx_io/lib/src/ft12_link.dart) | `Ft12CemiLink` (the `BusLink`), `busmonToLData`, `BusmonCounters` |
 | [`knx_io: lib/src/link.dart`](https://github.com/regetskcob/dart-knx/blob/main/packages/knx_io/lib/src/link.dart) | `BusLink` interface and `LinkException`, shared with the KNXnet/IP links |
-| [`server/lib/src/bus.dart`](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/ha-addon/knx_monitor/server/lib/src/bus.dart) | `BusConfig` fields for `hat`, `defaultLink`, monitor frame handling in `BusService` |
-| [`server/bin/server.dart`](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/ha-addon/knx_monitor/server/bin/server.dart) | `server hat [seconds]` command, `/api/box/hat` handler |
-| [`server/lib/box.dart`](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/ha-addon/knx_monitor/server/lib/box.dart) | Library export of the above for the box |
-| [`box/setup.sh`](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/box/setup.sh), [`box/files/knx-box.service`](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/box/files/knx-box.service) | Pi UART configuration, service sandbox |
-| [`lib/knx/busmon.dart`](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/lib/knx/busmon.dart) | App-side parser for raw monitor frames (`BusmonFrame.fromRaw`) |
+| [`server/lib/src/bus.dart`](https://github.com/regetskcob/Busclear-Code/blob/main/ha-addon/knx_monitor/server/lib/src/bus.dart) | `BusConfig` fields for `hat`, `defaultLink`, monitor frame handling in `BusService` |
+| [`server/bin/server.dart`](https://github.com/regetskcob/Busclear-Code/blob/main/ha-addon/knx_monitor/server/bin/server.dart) | `server hat [seconds]` command, `/api/box/hat` handler |
+| [`server/lib/box.dart`](https://github.com/regetskcob/Busclear-Code/blob/main/ha-addon/knx_monitor/server/lib/box.dart) | Library export of the above for the box |
+| [`box/setup.sh`](https://github.com/regetskcob/Busclear-Code/blob/main/box/setup.sh), [`box/files/knx-box.service`](https://github.com/regetskcob/Busclear-Code/blob/main/box/files/knx-box.service) | Pi UART configuration, service sandbox |
+| [`lib/knx/busmon.dart`](https://github.com/regetskcob/Busclear-Code/blob/main/lib/knx/busmon.dart) | App-side parser for raw monitor frames (`BusmonFrame.fromRaw`) |
 
 ### Reusing the transport
 
@@ -670,10 +670,10 @@ dart test test/kberry_test.dart test/ft12_link_test.dart test/busmon_counters_te
 
 | Test file | Documents |
 |---|---|
-| [`test/fake_kberry.dart`](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/ha-addon/knx_monitor/server/test/fake_kberry.dart) | Simulated module behind a `SerialLine`: acknowledges reset and frames, answers PEI identify and property reads/writes (serial, PID 52/57/58/64), confirms `L_Data.req`, sends prepared frames after a mode switch. Knobs: wrong baud rate, `mute`, `restart()` (`M_Reset.ind`), `repeatLast()` (lost ACK), `rejectBusmon`, `confirmRequests`. Also `BrokenLine` and `FlakyKberry` for I/O errors. |
-| [`test/kberry_test.dart`](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/ha-addon/knx_monitor/server/test/kberry_test.dart) | Frame bytes from the Weinzierl guide, decoder reassembly and resynchronisation, all probe steps, baud fallback, missing bus monitor support, read errors, BAOS restore after abort, one probe at a time, character device detection |
-| [`test/ft12_link_test.dart`](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/ha-addon/knx_monitor/server/test/ft12_link_test.dart) | Link layer with sending and source address, writing the individual address, bus monitor, baud fallback, `M_Reset.ind`, mute module (keepalive), read errors, duplicate frames, missing confirmation, waiting for a previous link or a running probe, `busmonToLData`, `BusService` in `hat` mode, `BusConfig` validation |
-| [`test/busmon_counters_test.dart`](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/ha-addon/knx_monitor/server/test/busmon_counters_test.dart) | Bus monitor counters, and that the add-on cannot use the HAT |
+| [`test/fake_kberry.dart`](https://github.com/regetskcob/Busclear-Code/blob/main/ha-addon/knx_monitor/server/test/fake_kberry.dart) | Simulated module behind a `SerialLine`: acknowledges reset and frames, answers PEI identify and property reads/writes (serial, PID 52/57/58/64), confirms `L_Data.req`, sends prepared frames after a mode switch. Knobs: wrong baud rate, `mute`, `restart()` (`M_Reset.ind`), `repeatLast()` (lost ACK), `rejectBusmon`, `confirmRequests`. Also `BrokenLine` and `FlakyKberry` for I/O errors. |
+| [`test/kberry_test.dart`](https://github.com/regetskcob/Busclear-Code/blob/main/ha-addon/knx_monitor/server/test/kberry_test.dart) | Frame bytes from the Weinzierl guide, decoder reassembly and resynchronisation, all probe steps, baud fallback, missing bus monitor support, read errors, BAOS restore after abort, one probe at a time, character device detection |
+| [`test/ft12_link_test.dart`](https://github.com/regetskcob/Busclear-Code/blob/main/ha-addon/knx_monitor/server/test/ft12_link_test.dart) | Link layer with sending and source address, writing the individual address, bus monitor, baud fallback, `M_Reset.ind`, mute module (keepalive), read errors, duplicate frames, missing confirmation, waiting for a previous link or a running probe, `busmonToLData`, `BusService` in `hat` mode, `BusConfig` validation |
+| [`test/busmon_counters_test.dart`](https://github.com/regetskcob/Busclear-Code/blob/main/ha-addon/knx_monitor/server/test/busmon_counters_test.dart) | Bus monitor counters, and that the add-on cannot use the HAT |
 
 ## 12. Alternatives considered
 

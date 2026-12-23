@@ -2,7 +2,7 @@ The app has a health check (Tools › Health check). The server (Home Assistant
 add-on, Docker container, Busclear Box) can run the part of it that needs
 neither the app nor the bus: the rules that work from the recorded history and
 the project alone. Home Assistant gets the result through the
-[Busclear integration](https://github.com/regetskcob/KNX-Monitor-HA): the
+[Busclear integration](https://github.com/regetskcob/Busclear-HA): the
 service `knx_monitor.run_health_check`, the sensor "Health" (ok, hints, faults)
 and the diagnostic sensor "Health findings".
 

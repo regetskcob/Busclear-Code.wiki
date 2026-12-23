@@ -1,5 +1,5 @@
 Busclear is licensed under the GNU General Public License v3.0 (see
-[LICENSE](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/LICENSE)). Dependencies from pub.dev keep their own licences; the
+[LICENSE](https://github.com/regetskcob/Busclear-Code/blob/main/LICENSE)). Dependencies from pub.dev keep their own licences; the
 apps list them under "Licences". This file covers code and data that live in
 this repository but come from elsewhere.
 
@@ -37,7 +37,7 @@ under the MIT License:
 
 `third_party/local_auth_windows/` is a modified copy of the Flutter plugin
 `local_auth_windows`, under its own licence in
-[third_party/local_auth_windows/LICENSE](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/third_party/local_auth_windows/LICENSE).
+[third_party/local_auth_windows/LICENSE](https://github.com/regetskcob/Busclear-Code/blob/main/third_party/local_auth_windows/LICENSE).
 Why it is vendored and when it goes away: `README.vendored.md` in the same
 folder.
 

@@ -67,7 +67,7 @@ refuses any pi-gen revision other than the pinned one (`box-image.yml`).
 `tool/release.sh box <version>` publishes only a run that was triggered by the
 tag push and built exactly the tagged commit, and only after
 `cosign verify-blob` has checked every file against the identity
-`https://github.com/regetskcob/KNX-Monitor-Source/.github/workflows/box-image.yml@refs/tags/box-v<version>`,
+`https://github.com/regetskcob/Busclear-Source/.github/workflows/box-image.yml@refs/tags/box-v<version>`,
 the trigger `push` and that commit. Without cosign, or if one check fails,
 nothing is published.
 
@@ -77,18 +77,19 @@ nothing is published.
 # Add-on (<arch>-knx-monitor) and Docker (knx-monitor)
 cosign verify ghcr.io/regetskcob/knx-monitor:<version> \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
-  --certificate-identity-regexp '^https://github.com/regetskcob/KNX-Monitor-Source/\.github/workflows/addon\.yml@refs/tags/addon-v'
+  --certificate-identity-regexp '^https://github.com/regetskcob/(Busclear|KNX-Monitor)-Source/\.github/workflows/addon\.yml@refs/tags/addon-v'
 
 # Busclear Box package and image
 cosign verify-blob knx-box-<version>.tar.gz --bundle knx-box-<version>.tar.gz.sigstore.json \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
-  --certificate-identity-regexp '^https://github.com/regetskcob/KNX-Monitor-Source/\.github/workflows/box-image\.yml@refs/tags/box-v'
+  --certificate-identity-regexp '^https://github.com/regetskcob/(Busclear|KNX-Monitor)-Source/\.github/workflows/box-image\.yml@refs/tags/box-v'
 
 # Checksums
 sha256sum -c SHA256SUMS.txt
 ```
 
-The identity pattern pins the building repository (`regetskcob/KNX-Monitor-Source`),
+The identity pattern pins the building repository (`regetskcob/Busclear-Source`,
+until 23 December 2026 `regetskcob/KNX-Monitor-Source`; older signatures keep that name),
 the workflow file and the tag prefix; another repository of the same account
 does not pass.
 Every signature is recorded in the public Rekor transparency log, including the
@@ -128,7 +129,7 @@ and without `workflow` or `write:packages` scope unless needed.
   compromised third-party actions, stolen tokens without tag permission and
   accidental tags, not against an attacker with full write access. That is why
   the tag ruleset matters.
-- The public repository `regetskcob/KNX-Monitor`, which carries the add-on
+- The public repository `regetskcob/Busclear`, which carries the add-on
   metadata and the releases, has its own settings; overwriting a release there
   is not prevented by the rules above.
 - Image tags in ghcr.io can be overwritten. Home Assistant offers a new version

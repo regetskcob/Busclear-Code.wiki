@@ -978,13 +978,13 @@ user confirms the connection.
 | Server | ntfy or webhook target | Only if the admin configures reports |
 | Server | InfluxDB | Only if the admin enables the export |
 | Prometheus | Server `/metrics` (inbound) | Only if the admin enables it |
-| Official store builds | App Store or Google Play, through the RevenueCat SDK | To check purchases; only when built with `RC_APPLE_KEY` / `RC_GOOGLE_KEY` (`lib/platform/store_plan.dart`) |
+| Official store builds | App Store or Google Play directly (StoreKit 2, Play Billing), no server of ours | To check purchases on this device; only when built with `PURCHASES=true` (every store build, `lib/platform/store_plan.dart`) |
 | Official Windows builds | Licence server | To refresh a bought licence; only when built with `LICENSE_PUBLIC_KEY` and `WINDOWS_SHOP` (`lib/platform/license_plan.dart`) |
 | Builds that sell through the website (official Windows builds, builds with an account) | `busclear.de/kaufen/angebote.json` | When the plan page asks for the offers and prices (`webOffers` in `lib/platform/web_shop.dart`); a plain GET without identifiers |
 
 A build from this source without those keys contacts neither. Which features
 it unlocks is decided in `planSourceFor` (`lib/platform/store_plan.dart`): web
-and Linux builds (for one installation) and builds with `PLAN_OPEN=true` unlock everything, debug
+and Linux builds (for one installation) and builds with `PURCHASES=false` unlock everything, debug
 builds too, release builds without a purchase path stay on the free tier. There is no
 telemetry, analytics or crash reporting to a third party in this code.
 Diagnostics packages (below) are files the user shares by hand.
@@ -1166,8 +1166,8 @@ Collected from the sections above, and in `tool/public-repo/SECURITY.md`:
 ## Reporting a vulnerability
 
 Please do not open a public issue for security problems. Use GitHub's
-[private vulnerability reporting](https://github.com/regetskcob/KNX-Monitor/security/advisories/new)
-on the repository `regetskcob/KNX-Monitor`. Only the latest release of the app,
+[private vulnerability reporting](https://github.com/regetskcob/Busclear/security/advisories/new)
+on the repository `regetskcob/Busclear`. Only the latest release of the app,
 the add-on and the Busclear Box receives security fixes. Scope and known limits are
 listed in `tool/public-repo/SECURITY.md`, which is published as `SECURITY.md` in
 that repository.

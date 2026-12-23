@@ -2,8 +2,8 @@ A tap point is one bus connection at a specific place in an installation: a
 tunnel to an IP interface, routing, or the KNX HAT of the box. With several of
 them, e.g. one per line, Busclear shows everything in one list and can tell
 what a coupler forwarded and what it filtered
-([issue #8](https://github.com/regetskcob/KNX-Monitor/issues/8)). The user
-guide is in [DOCS.md](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/ha-addon/knx_monitor/DOCS.md#tap-points-several-connections);
+([issue #8](https://github.com/regetskcob/Busclear/issues/8)). The user
+guide is in [DOCS.md](https://github.com/regetskcob/Busclear-Code/blob/main/ha-addon/knx_monitor/DOCS.md#tap-points-several-connections);
 this page describes how it works.
 
 With a single tap point nothing of this is active: no chips, no column, no

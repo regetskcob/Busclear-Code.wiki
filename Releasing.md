@@ -4,7 +4,7 @@ verify` runs the same checks as the CI and is the step before every push.
 ## Home Assistant add-on
 
 Home Assistant reads add-on versions from the public repository
-[regetskcob/KNX-Monitor](https://github.com/regetskcob/KNX-Monitor), which is
+[regetskcob/Busclear](https://github.com/regetskcob/Busclear), which is
 the add-on repository users add. It must only ever offer versions whose images
 exist.
 
@@ -31,7 +31,7 @@ attached to the release in the add-on repository.
 ## Home Assistant integration
 
 The Busclear integration (`ha-integration/`) lives in its own public
-repository, `regetskcob/KNX-Monitor-HA`, where HACS finds it. Its version is in
+repository, `regetskcob/Busclear-HA`, where HACS finds it. Its version is in
 `manifest.json`. `tool/release.sh integration` copies the state there as one
 commit, tags `v<version>` and creates the GitHub release HACS offers as the
 update. Release it after the add-on version it needs. In HACS it is called

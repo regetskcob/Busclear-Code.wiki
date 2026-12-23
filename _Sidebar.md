@@ -42,6 +42,7 @@
 
 **Project**
 
+- [Purchases](Purchases)
 - [Releasing](Releasing)
 - [Release and supply chain security](Release-and-supply-chain-security)
 - [Third-party notices](Third-party-notices)

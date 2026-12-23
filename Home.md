@@ -1,9 +1,9 @@
 # Busclear
 
 Technical documentation of Busclear. Users of the Home Assistant add-on find
-their guide in [ha-addon/knx_monitor/DOCS.md](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/ha-addon/knx_monitor/DOCS.md).
+their guide in [ha-addon/knx_monitor/DOCS.md](https://github.com/regetskcob/Busclear-Code/blob/main/ha-addon/knx_monitor/DOCS.md).
 The same documents are published as the
-[wiki](https://github.com/regetskcob/KNX-Monitor-Code/wiki), generated from
+[wiki](https://github.com/regetskcob/Busclear-Code/wiki), generated from
 this folder on every release; changes go here.
 
 ## Overview
@@ -82,11 +82,13 @@ this folder on every release; changes go here.
 
 ## Project
 
+- [purchases.md](Purchases): Plus and Pro in the App Store and on Google
+  Play without an account or server: products, expiry, what counts offline.
 - [releasing.md](Releasing): how add-on, box and app releases are built and
   published.
 - [release-security.md](Release-and-supply-chain-security): supply chain, signed images and
   how to verify them.
 - [third-party-notices.md](Third-party-notices): code and data from other
   projects.
-- Contributing: [../CONTRIBUTING.md](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/CONTRIBUTING.md). Licence:
-  [../LICENSE](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/LICENSE), trademarks: [../TRADEMARKS.md](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/TRADEMARKS.md).
+- Contributing: [../CONTRIBUTING.md](https://github.com/regetskcob/Busclear-Code/blob/main/CONTRIBUTING.md). Licence:
+  [../LICENSE](https://github.com/regetskcob/Busclear-Code/blob/main/LICENSE), trademarks: [../TRADEMARKS.md](https://github.com/regetskcob/Busclear-Code/blob/main/TRADEMARKS.md).

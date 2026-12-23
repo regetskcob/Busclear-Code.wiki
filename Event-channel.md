@@ -2,9 +2,9 @@ The server's events for automations (a watcher fired, an alarm or fault came
 or went, the bus connection was lost or is back) as a WebSocket. In the Home
 Assistant add-on the same events go onto Home Assistant's event bus through the
 Supervisor. A Busclear Box or the Docker container has no Supervisor; there the
-[Busclear integration](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/ha-integration/README.md) (Home Assistant Container)
+[Busclear integration](https://github.com/regetskcob/Busclear-Code/blob/main/ha-integration/README.md) (Home Assistant Container)
 reads them from this channel, and other systems (a planned ioBroker adapter,
-[#3](https://github.com/regetskcob/KNX-Monitor/issues/3)) can do the same.
+[#3](https://github.com/regetskcob/Busclear/issues/3)) can do the same.
 
 Available from Busclear 1.12.0 on: `GET /api/ha/state` then carries
 `"events": 1`, the format version below. A client connects only when it sees

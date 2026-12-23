@@ -165,7 +165,7 @@ Verification is described in [release-security.md](Release-and-supply-chain-secu
 | Raspberry Pi 3 / 3B+ | Runs the arm64 image in principle and fits the case; not verified. `setup.sh` adds `dtoverlay=disable-bt` under `[pi3]` as for the Pi 4. |
 | Raspberry Pi 2, Pi Zero / Zero W, anything 32-bit only | Not supported: `setup.sh` refuses to run on anything but `aarch64`, and all builds are 64-bit (arm64). The Pi Zero 2 W is 64-bit but has only 512 MB RAM and is not tested. |
 
-In short: a Raspberry Pi 4 is the tested model; a Pi 3 with the 64-bit OS should work for continuous recording, but long evaluations (reports, charts over months) take longer there. Prefer an SSD over an SD card for months of history; the write interval (default 5 s) already bundles writes. Space needed: see "Continuous recording" in the [add-on docs](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/ha-addon/knx_monitor/DOCS.md#continuous-recording), the box uses the same history.
+In short: a Raspberry Pi 4 is the tested model; a Pi 3 with the 64-bit OS should work for continuous recording, but long evaluations (reports, charts over months) take longer there. Prefer an SSD over an SD card for months of history; the write interval (default 5 s) already bundles writes. Space needed: see "Continuous recording" in the [add-on docs](https://github.com/regetskcob/Busclear-Code/blob/main/ha-addon/knx_monitor/DOCS.md#continuous-recording), the box uses the same history.
 
 A Pi 4 has no RTC. `setup.sh` does not configure an external RTC module such as a
 DS3231; that would need its own `dtoverlay=i2c-rtc,…` line in `config.txt`.
@@ -875,7 +875,7 @@ package as for a manual install. Check it before unpacking: download
 # Signature (cosign, https://docs.sigstore.dev/): built by box-image.yml for this tag
 cosign verify-blob knx-box-<version>.tar.gz --bundle knx-box-<version>.tar.gz.sigstore.json \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
-  --certificate-identity "https://github.com/regetskcob/KNX-Monitor-Source/.github/workflows/box-image.yml@refs/tags/box-v<version>"
+  --certificate-identity-regexp '^https://github.com/regetskcob/(Busclear|KNX-Monitor)-Source/\.github/workflows/box-image\.yml@refs/tags/box-v<version>$'
 # Checksums; --ignore-missing: only the files downloaded
 sha256sum -c --ignore-missing SHA256SUMS.txt
 ```
@@ -963,7 +963,7 @@ latch clip. Outside dimensions 100 × 69 × 29.5 mm (32.5 mm with the DIN-rail b
 with the case closed. It is a preview: insert holes are calibrated with a
 step test, but the complete assembly and the DIN-rail base are not fully verified,
 and the case has no IP rating. Parts list, print settings and assembly:
-[box/case/README.md](https://github.com/regetskcob/KNX-Monitor-Code/blob/main/box/case/README.md). Every box release includes the folder
+[box/case/README.md](https://github.com/regetskcob/Busclear-Code/blob/main/box/case/README.md). Every box release includes the folder
 as `knx-box-case-<version>.zip`.
 
 ## Tests
